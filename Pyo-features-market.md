@@ -1,5 +1,7 @@
 ## Welcome to the pyo features market. ##
 
 As you may know, keeping pyo up-to-date, efficient and bug free, testing on the three major platforms (Windows, OSX, Linux) and packaging it for Windows and OSX takes already a huge amount of time. With the family growing and the teaching activities, it is harder than before to find the time to extend the library. I'm very proud of what pyo is becoming and totally dedicated to its maintenance, to bug fixing and, to improving the core code.
- 
+
+I'm now asking the community to help me making pyo an even better dsp module!
+
 If you want to support the development of new features in the pyo module, you can make a donation and leave a message to tell me which feature you want to promote. As soon as a feature has reaches its target, I will work on it for its inclusion in the next release. 
