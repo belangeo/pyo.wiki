@@ -17,3 +17,14 @@ Migration to Python 3 | 0/600$ | pending | This feature will add Python 3 suppor
 Windows 64-bit build | 0/500$ | pending | This feature will allow to run pyo under a 64-bit python under Windows. This imply to setup a development machine to compile pyo and its dependencies under a 64-bit architecture. 
 Jack MIDI support | 0/150$ | pending | This feature will allow Jack users to connect their MIDI interfaces to pyo with Jack MIDI (which offers much more flexibility) instead of Portmidi. 
 Events: composition framework | 0/400$ | pending | The goal of this feature is to give access to a flexible but simple to use composition framework (à la SuperCollider's Patterns). The framework would be split in two parts, the first dedicated to the instrument designs and the other to the pattern/sequence/score generation. 
+
+---
+
+**Possible status**
+
+Status | Development state
+-------|------------------
+pending | Waiting to reach financial target.
+in-progress | Financial target is reached and the feature is under development.
+testing | The feature is functional and available for testing.
+included v. x.x.x | The feature is fully tested and included in the release version x.x.x.
