@@ -10,3 +10,6 @@ If you want me to add a feature that is not in this list, just send a message on
 
 ---
 
+Feature | target | status | Description
+--------|--------|--------|------------
+MidiFile & MidiFileReader objects |
