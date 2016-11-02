@@ -4,7 +4,7 @@ As you may know, keeping pyo up-to-date, efficient and bug free, testing on the 
 
 I'm now asking the community to help me making pyo an even better dsp module!
 
-If you want to support the development of new features in the pyo module, you can make a donation and leave a message to tell me which feature you want to promote. As soon as a feature has reaches its target, I will work on it for its inclusion in the next release. 
+If you want to support the development of new features in the pyo module, you can make a donation and leave a message to tell me which feature you want to promote. As soon as a feature has reaches its target (in Canadian dollars), I will work on it for its inclusion in the next release. 
 
 If you want me to add a feature that is not in this list, just send a message on the [mailing-list](https://groups.google.com/forum/#!forum/pyo-discuss) to explain what you wish to be able to do with pyo.
 
