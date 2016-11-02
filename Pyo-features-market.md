@@ -30,6 +30,8 @@ Status | Development state
 **testing** | The feature is functional and available for testing by the community.
 **included v. x.x.x** | The feature is fully tested and included in the release version x.x.x.
 
-**To make a donation, click on the button below**
+---
+
+**Click on the button to make a donation**
 
 [![](https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9CA99DH6ES3HA)
