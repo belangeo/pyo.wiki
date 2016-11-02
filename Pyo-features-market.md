@@ -12,4 +12,4 @@ If you want me to add a feature that is not in this list, just send a message on
 
 Feature | target | status | Description
 --------|--------|--------|------------
-MidiFile & MidiFileReader objects |
+MidiFile & MidiFileReader objects | 0/400$ | pending | This feature will add a built-in Midifile object able to parse, modifiy and, create midi files. In addition, a MidifileReader will allow one to play (with time and pitch controls) midi files loaded in Midifile object, either directly to the internal midi input or to the midi out of the Server. 
