@@ -24,7 +24,7 @@ Events: composition framework | 0/400$ | pending | The goal of this feature is t
 
 Status | Development state
 -------|------------------
-pending | Waiting to reach financial target.
-in-progress | Financial target is reached and the feature is under development.
-testing | The feature is functional and available for testing.
-included v. x.x.x | The feature is fully tested and included in the release version x.x.x.
+**pending** | Waiting to reach financial target.
+**in-progress** | Financial target is reached and the feature is under development.
+**testing** | The feature is functional and available for testing by the community.
+**included v. x.x.x** | The feature is fully tested and included in the release version x.x.x.
