@@ -13,5 +13,4 @@ If you want me to add a feature that is not in this list, just send a message on
 Feature | Target | Status | Description
 --------|--------|--------|------------
 MidiFile & MidiFileReader objects | 0/400$ | pending | This feature will add a built-in Midifile object able to parse, modifiy and, create midi files. In addition, a MidifileReader will allow one to play (with time and pitch controls) midi files loaded in Midifile object, either directly to the internal midi input or to the midi out of the Server. 
-
 Migration to Python 3 | 0/600$ | pending | This feature will add Python 3 support (while keeping Python 2.7 support) to pyo. This imply changes to both the python and (especially) C layers of code. Because pyo offers GUI written with WxPython, the module will have to support WxPython Phoenix, which support Python 3.
