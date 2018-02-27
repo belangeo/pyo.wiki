@@ -16,7 +16,7 @@ Feature | Target | Status | Description
 MidiFile & MidiFileReader objects | 200/400$ | pending | This feature will add a built-in Midifile object able to parse, modifiy and, create midi files. In addition, a MidifileReader will allow one to play (with time and pitch controls) midi files loaded in Midifile object, either directly to the internal midi input or to the midi out of the Server.
 Windows 64-bit build | 0/500$ | pending | This feature will allow to run pyo under a 64-bit python under Windows. This imply to setup a development machine to compile pyo and its dependencies under a 64-bit architecture. 
 Jack MIDI support | 150/150$ | included v. 0.8.8 | This feature will allow Jack users to connect their MIDI interfaces to pyo with Jack MIDI (which offers much more flexibility) instead of Portmidi. 
-Events: composition framework | 0/400$ | pending | The goal of this feature is to give access to a flexible but simple to use composition framework (à la SuperCollider's Patterns). The framework would be split in two parts, the first dedicated to the instrument designs and the other to the pattern/sequence/score generation. 
+Events: composition framework | 100/400$ | pending | The goal of this feature is to give access to a flexible but simple to use composition framework (à la SuperCollider's Patterns). The framework would be split in two parts, the first dedicated to the instrument designs and the other to the pattern/sequence/score generation. 
 
 ---
 
